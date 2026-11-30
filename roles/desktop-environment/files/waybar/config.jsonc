@@ -50,13 +50,14 @@
 
             // Terminals
             "class<kitty>": "", // ``, ``, ``, ``
+            "class<com.mitchellh.ghostty>": "", //"",
             "class<foot>": "",
             "class<gnome-terminal>": "",
             "class<.*Ptyxis>": "",
 
             // Code / editors
             "class<jetbrains-idea>": "",
-            "class<code>": "", // ``, ``, ``
+            "class<code|com.microsoft.VSCode>": "", // ``, ``, ``
             "class<gedit>": "",
             "class<.*TextEditor>": "",
 

@@ -6,7 +6,7 @@ window-inherit-working-directory = false
 
 # --- Theme & Colors ---
 # Automatically switches between dark and light based on your desktop's color-scheme preference
-theme = dark:Catppuccin Mocha,light:Catppuccin Latte
+theme = dark:Catppuccin Frappe,light:Catppuccin Latte
 scrollbar = system
 mouse-scroll-multiplier = precision:2,discrete:1
 
