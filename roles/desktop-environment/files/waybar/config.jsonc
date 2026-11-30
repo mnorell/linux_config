@@ -11,7 +11,8 @@
         "sway/window"
     ],
     "modules-right": [
-        "idle_inhibitor",   
+        "idle_inhibitor",
+        "custom/darkmode",   
         "pulseaudio",
         "backlight",
         "cpu",
@@ -185,6 +186,14 @@
         "return-type": "json",
         "exec": "sh ~/.config/waybar/scripts/get_cpugovernor.sh",
         "on-click": "sh ~/.config/waybar/scripts/toggle_cpugovernor.sh",
+        "tooltip": true
+    },
+    "custom/darkmode": {
+        "format": "{}",
+        "interval": 5,
+        "return-type": "json",
+        "exec": "sh ~/.config/waybar/scripts/get_darkmode.sh",
+        "on-click": "sh ~/.config/waybar/scripts/toggle_darkmode.sh",
         "tooltip": true
     }
 }

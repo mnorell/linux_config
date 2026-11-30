@@ -31,6 +31,8 @@
     - ~/.config/waybar/scripts/get_layout.sh
     - ~/.config/waybar/scripts/get_cpugovernor.sh
     - ~/.config/waybar/scripts/toggle_cpugovernor.sh
+    - ~/.config/waybar/scripts/get_darkmode.sh
+    - ~/.config/waybar/scripts/toggle_darkmode.sh
 
 # - name: Add iosevka icon font
 #   ansible.builtin.copy:
