@@ -134,8 +134,8 @@
         },
         "format": "{time}, {capacity}% {icon}",
         "format-full": "{capacity}% {icon}",
-        "format-charging": "{time}, {capacity}% ",
-        "format-plugged": "{capacity}% ",
+        "format-charging": "{time}, {capacity}% ",
+        "format-plugged": "{capacity}% ",
         // "format-alt": "{time}, {capacity}% {icon}",
         "format-icons": ["", "", "", "", ""]
     },
