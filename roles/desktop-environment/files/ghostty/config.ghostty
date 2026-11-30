@@ -1,0 +1,33 @@
+# --- Shell & Integration ---
+command = /usr/bin/env fish
+shell-integration = fish
+working-directory = home
+window-inherit-working-directory = false
+
+# --- Theme & Colors ---
+# Automatically switches between dark and light based on your desktop's color-scheme preference
+theme = dark:Catppuccin Mocha,light:Catppuccin Latte
+scrollbar = system
+mouse-scroll-multiplier = precision:2,discrete:1
+
+# --- Typography ---
+font-family = JetBrains Mono
+font-size = 10
+font-thicken = true
+#adjust-cell-height = 10%
+
+# --- Window & Layout ---
+window-padding-x = 5
+window-padding-y = 5
+window-padding-balance = true
+window-decoration = false
+confirm-close-surface = false
+
+# --- Cursor & Selection ---
+cursor-style = bar
+cursor-style-blink = false
+mouse-hide-while-typing = true
+copy-on-select = true
+
+# --- Keybindings ---
+keybind = ctrl+enter=unbind

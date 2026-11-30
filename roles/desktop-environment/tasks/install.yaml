@@ -26,6 +26,18 @@
       - kitty
     state: present
 
+- name: Enable Ghostty COPR repository
+  become: true
+  community.general.copr:
+    name: scottames/ghostty
+    state: enabled
+
+- name: Install Ghostty
+  become: true
+  ansible.builtin.package:
+    name: ghostty
+    state: present
+
 - name: Install cli tools
   become: true
   ansible.builtin.package:

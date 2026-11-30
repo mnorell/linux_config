@@ -1,6 +1,6 @@
 bindsym {
     # Terminal
-    $super+Return exec kitty
+    $super+Return exec ghostty
     #$super+Return exec ptyxis --new-window
     
     # Browser

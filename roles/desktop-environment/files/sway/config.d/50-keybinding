@@ -3,7 +3,7 @@ bindsym {
     # Basics:
     #
         # Show help
-        $super+h exec kitty bat --paging always ~/.config/sway/instructions.md
+        $super+h exec ghostty -e bat --paging always ~/.config/sway/instructions.md
 
         # Kill focused window
         $super+Shift+q kill
